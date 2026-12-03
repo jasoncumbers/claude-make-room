@@ -1,0 +1,17 @@
+{
+  "_help": "Copy to ~/.config/make-room/config.json (or set MAKE_ROOM_CONFIG) and edit. Keys starting with _ are ignored.",
+  "scan": ["~/Downloads", "~/Movies"],
+  "caches": ["~/Library/Caches", "~/.cache", "~/.npm/_cacache"],
+  "archive_destinations": [
+    {"name": "Archive", "path": "/Volumes/Archive/make-room"}
+  ],
+  "never_touch": ["~/Movies/Current project"],
+  "backup_drives": ["Backup"],
+  "hold_if_running": [],
+  "recent_days": 7,
+  "old_after_days": 30,
+  "large_file_mb": 500,
+  "target_free_gb": null,
+  "snapshot_backup_max_hours": 24,
+  "leave_note": true
+}
